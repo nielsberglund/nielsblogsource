@@ -154,3 +154,9 @@ params = ["categories", "tags"]
     # as long as miscblogstuff is a sibling folder of nielsblogsource.
     source = "../miscblogstuff/drafts"
     target = "content/drafts"
+  [[module.mounts]]
+    # Skip Windows/OneDrive desktop.ini files; the hidden+system copy in
+    # publishDir can't be overwritten and breaks the static file copy.
+    source = "static"
+    target = "static"
+    excludeFiles = ["**/desktop.ini"]
