@@ -1,7 +1,7 @@
 baseurl = "https://nielsberglund.com"
 title = "Niels Berglund"
 theme = "hugo-theme-cleanwhite"
-languageCode = "en-us"
+locale = "en-us"
 # Enable comments by entering your Disqus shortname
 # disqusShortname = "manageddata"
 # comment as GA as not used
@@ -159,4 +159,4 @@ params = ["categories", "tags"]
     # publishDir can't be overwritten and breaks the static file copy.
     source = "static"
     target = "static"
-    excludeFiles = ["**/desktop.ini"]
+    files = ["! desktop.ini", "! **/desktop.ini"]
